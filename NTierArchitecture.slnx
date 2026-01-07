@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NTierArchitecture.Business/NTierArchitecture.Business.csproj" Id="9e24fc21-6f0c-4550-b812-ca7baef820ef" />
+  <Project Path="NTierArchitecture.DataAccess/NTierArchitecture.DataAccess.csproj" />
+  <Project Path="NTierArchitecture.Entity/NTierArchitecture.Entity.csproj" />
+  <Project Path="NTierArchitecture.WebAPI/NTierArchitecture.WebAPI.csproj" Id="bb83f541-5f4d-46a4-b215-bbc94205fd16" />
+</Solution>
